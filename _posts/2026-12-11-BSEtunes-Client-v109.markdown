@@ -2,7 +2,7 @@
 layout: default
 title:  "BSEtunes .NET Client v1.0.9"
 date:   2026-12-11 14:30:12 +0200
-description: The new version adds a Windows client and updates playback and platform support.
+description: This release brings a substantial update to BSE Tunes, including a new Windows client, improved music discovery and playback, and an upgrade to .NET 10.
 image: /assets/images/content/bsetunes_client/2026-12-11-BSEtunes-client-v109/IMG_7397.PNG
 ---
 
@@ -12,14 +12,34 @@ image: /assets/images/content/bsetunes_client/2026-12-11-BSEtunes-client-v109/IM
 
 ![Append To](/assets/images/content/bsetunes_client/2026-12-11-BSEtunes-client-v109/IMG_7397.PNG)
 
-## What's new in version 1.0.9
+## What’s new
 
-- Added a WinUI client with album browsing, playback controls, selection-state handling, and sideloading documentation.
-- Upgraded the solution to .NET 10.
-- Improved random playback across the MAUI and WinUI clients.
-- Updated media management and replaced the web-service integration.
-- Refined iOS configuration and album/playlist UI behavior.
-- Updated localized resources and project configuration.
+### Windows client
+
+- Added a WinUI client with album and playlist browsing, search suggestions, and track search.
+- Added playlist creation, deletion, reordering, and context-menu actions.
+- Improved navigation, incremental loading, and album search.
+- Added instructions and screenshots for sideloading the Windows app.
+
+### Playback and music discovery
+
+- Improved random playback, including the ability to filter playback by genre.
+- Refined track selection and playlist assignment during playback.
+- Added and improved album genre filtering.
+- Updated the player bar and playback controls.
+
+### Services and data handling
+
+- Reworked data-service integration and paging for albums and playlist entries.
+- Improved album pagination, track-count handling, caching, and file prefetching.
+- Expanded shared media services to support the Windows client.
+
+### Platform and interface updates
+
+- Upgraded the application and dependencies to .NET 10.
+- Refined responsive layouts and album and playlist views.
+- Set dark mode as the default theme.
+- Updated iOS configuration and localized resources.
 
 
 This clients are one part of the full BSE stack, which includes:
